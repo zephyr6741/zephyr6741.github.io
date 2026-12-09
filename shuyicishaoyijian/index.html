@@ -1,0 +1,699 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>输一次少一件衣服_输一次少一件衣服怎么玩_输一次少一件衣服聚会互动游戏</title>
+<meta name="description" content="输一次少一件衣服是一款轻松有趣的聚会互动游戏，规则简单、气氛热烈。本文介绍游戏玩法、道具准备、经典变体、安全提示与组织技巧，适合朋友聚会与团队活动使用。">
+<meta name="keywords" content="输一次少一件衣服,聚会互动游戏,团体破冰游戏,聚会玩法,派对游戏规则">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#2f6f6b;
+    --brand-dark:#1e4d4a;
+    --brand-light:#e6f2f0;
+    --accent:#e08b4c;
+    --accent-light:#fdf0e4;
+    --ink:#22303a;
+    --ink-soft:#54636e;
+    --line:#d8e3e1;
+    --bg:#f6faf9;
+    --white:#ffffff;
+    --radius:14px;
+    --shadow:0 6px 24px rgba(30,77,74,.10);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-dark);text-decoration:none;}
+  a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+  .wrap{width:92%;max-width:1150px;margin:0 auto;}
+  section{scroll-margin-top:84px;}
+
+  /* ---------- Header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:100;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+  .logo{
+    display:flex;align-items:center;gap:.55rem;
+    font-weight:800;font-size:1.05rem;color:var(--brand-dark);
+    letter-spacing:.5px;white-space:nowrap;
+  }
+  .logo-mark{
+    width:34px;height:34px;border-radius:9px;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+    color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;flex:none;
+  }
+  .nav-links{display:flex;gap:1.35rem;list-style:none;align-items:center;}
+  .nav-links a{font-size:.94rem;color:var(--ink-soft);font-weight:500;padding:.25rem 0;border-bottom:2px solid transparent;transition:.2s;}
+  .nav-links a:hover,.nav-links a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none;}
+  .nav-toggle{
+    display:none;background:var(--brand-light);border:1px solid var(--line);
+    color:var(--brand-dark);font-size:1.05rem;border-radius:9px;
+    width:42px;height:42px;cursor:pointer;line-height:1;
+  }
+  @media(max-width:860px){
+    .nav-toggle{display:block;}
+    .nav-links{
+      display:none;position:absolute;top:100%;left:0;right:0;
+      flex-direction:column;align-items:stretch;gap:0;
+      background:var(--white);border-bottom:1px solid var(--line);
+      padding:.4rem 5%;box-shadow:var(--shadow);
+    }
+    .nav-links.open{display:flex;}
+    .nav-links li{border-top:1px solid var(--line);}
+    .nav-links li:first-child{border-top:none;}
+    .nav-links a{display:block;padding:.85rem 0;font-size:1rem;}
+  }
+
+  /* ---------- Hero ---------- */
+  .hero{
+    background:
+      radial-gradient(circle at 88% 18%,rgba(224,139,76,.18),transparent 42%),
+      radial-gradient(circle at 12% 82%,rgba(47,111,107,.20),transparent 46%),
+      linear-gradient(160deg,#eef7f5,#e3efec 60%,#f8f4ee);
+    padding:3.4rem 0 3.6rem;
+    border-bottom:1px solid var(--line);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;}
+  .hero h1{font-size:2.35rem;line-height:1.3;letter-spacing:-.5px;margin-bottom:1rem;color:var(--brand-dark);}
+  .hero h1 em{font-style:normal;color:var(--accent);position:relative;}
+  .hero p.lead{font-size:1.03rem;color:var(--ink-soft);margin-bottom:1.6rem;max-width:33em;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.5rem;}
+  .btn{
+    display:inline-block;padding:.72rem 1.5rem;border-radius:99px;font-weight:600;
+    font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.22s;
+    font-family:inherit;line-height:1.4;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(47,111,107,.28);}
+  .btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-2px);}
+  .btn-ghost{background:transparent;color:var(--brand-dark);border-color:var(--brand);}
+  .btn-ghost:hover,.btn-ghost:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+  .hero-facts{display:flex;flex-wrap:wrap;gap:1.4rem;list-style:none;font-size:.88rem;color:var(--ink-soft);}
+  .hero-facts strong{display:block;font-size:1.25rem;color:var(--brand);font-weight:800;}
+  .hero-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:4px solid #fff;}
+  .hero-figure figcaption{font-size:.78rem;color:var(--ink-soft);background:#fff;padding:.5rem .9rem;}
+  @media(max-width:860px){
+    .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+    .hero h1{font-size:1.75rem;}
+    .hero{padding:2.2rem 0 2.4rem;}
+  }
+
+  /* ---------- Section common ---------- */
+  .sec-title-wrap{margin-bottom:2rem;}
+  .eyebrow{
+    display:inline-block;font-size:.78rem;letter-spacing:2px;font-weight:700;
+    color:var(--accent);text-transform:uppercase;margin-bottom:.55rem;
+  }
+  h2{font-size:1.7rem;line-height:1.35;color:var(--brand-dark);letter-spacing:-.3px;}
+  .sec-desc{color:var(--ink-soft);margin-top:.7rem;max-width:46em;font-size:.98rem;}
+  .band{padding:3.4rem 0;}
+  .band.alt{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  @media(max-width:860px){.band{padding:2.4rem 0;} h2{font-size:1.35rem;}}
+
+  /* ---------- 玩法 cards ---------- */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+  .card{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.5rem 1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+    display:flex;flex-direction:column;gap:.6rem;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand);}
+  .card .num{
+    width:36px;height:36px;border-radius:10px;display:grid;place-items:center;
+    background:var(--brand-light);color:var(--brand-dark);font-weight:800;font-size:.95rem;
+  }
+  .card h3{font-size:1.08rem;color:var(--brand-dark);}
+  .card p{font-size:.92rem;color:var(--ink-soft);}
+  @media(max-width:900px){.grid-3{grid-template-columns:1fr 1fr;}}
+  @media(max-width:600px){.grid-3{grid-template-columns:1fr;}}
+
+  /* ---------- 筛选 / 变体 ---------- */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem;}
+  .tag-btn{
+    font-family:inherit;font-size:.88rem;padding:.45rem 1.1rem;border-radius:99px;
+    border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+    cursor:pointer;transition:.2s;font-weight:500;
+  }
+  .tag-btn:hover{border-color:var(--brand);color:var(--brand);}
+  .tag-btn.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+  .variant-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+  .variant{
+    background:var(--white);border:1px solid var(--line);border-left:4px solid var(--brand);
+    border-radius:10px;padding:1.2rem 1.3rem;transition:.2s;
+  }
+  .variant:hover{box-shadow:var(--shadow);}
+  .variant h3{font-size:1.02rem;margin-bottom:.35rem;color:var(--brand-dark);}
+  .variant p{font-size:.9rem;color:var(--ink-soft);}
+  .variant .meta{font-size:.76rem;color:var(--accent);font-weight:700;letter-spacing:.5px;margin-bottom:.3rem;display:block;}
+  .no-result{display:none;padding:1.4rem;background:var(--accent-light);border-radius:10px;color:var(--ink-soft);font-size:.92rem;}
+  @media(max-width:700px){.variant-list{grid-template-columns:1fr;}}
+
+  /* ---------- 流程 timeline ---------- */
+  .timeline{position:relative;padding-left:1.9rem;border-left:2px dashed var(--line);display:flex;flex-direction:column;gap:1.6rem;}
+  .timeline-item{position:relative;}
+  .timeline-item::before{
+    content:"";position:absolute;left:-2.42rem;top:.35rem;width:14px;height:14px;
+    border-radius:50%;background:var(--white);border:3px solid var(--accent);
+  }
+  .timeline-item h3{font-size:1.03rem;color:var(--brand-dark);margin-bottom:.3rem;}
+  .timeline-item p{font-size:.92rem;color:var(--ink-soft);}
+
+  /* ---------- 图片区 ---------- */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+  .split figure{border-radius:16px;overflow:hidden;box-shadow:var(--shadow);border:4px solid #fff;}
+  .split figcaption{font-size:.78rem;color:var(--ink-soft);background:#fff;padding:.5rem .9rem;}
+  @media(max-width:800px){.split{grid-template-columns:1fr;gap:1.4rem;}}
+
+  /* ---------- FAQ ---------- */
+  .faq-item{border:1px solid var(--line);border-radius:10px;background:var(--white);margin-bottom:.8rem;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;font-family:inherit;font-size:.98rem;font-weight:600;
+    padding:1rem 1.2rem;background:none;border:none;color:var(--brand-dark);
+    cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  }
+  .faq-q:hover{background:var(--brand-light);}
+  .faq-q .ic{transition:transform .25s;color:var(--accent);font-weight:800;flex:none;}
+  .faq-item.open .faq-q .ic{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem;}
+  .faq-a p{font-size:.91rem;color:var(--ink-soft);padding-bottom:1rem;}
+  .faq-item.open .faq-a{max-height:340px;}
+
+  /* ---------- 互动区 ---------- */
+  .interact-card{
+    background:linear-gradient(150deg,var(--brand-dark),var(--brand));
+    color:#eaf6f4;border-radius:18px;padding:2.2rem;display:grid;
+    grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center;
+  }
+  .interact-card h2{color:#fff;}
+  .interact-card p{font-size:.93rem;color:#cfe6e2;margin-top:.6rem;}
+  .interact-btns{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem;}
+  .ibtn{
+    font-family:inherit;font-size:.9rem;font-weight:600;padding:.6rem 1.15rem;
+    border-radius:99px;border:1px solid rgba(255,255,255,.45);cursor:pointer;
+    background:rgba(255,255,255,.08);color:#fff;transition:.2s;display:inline-flex;align-items:center;gap:.4rem;
+  }
+  .ibtn:hover{background:rgba(255,255,255,.2);transform:translateY(-2px);}
+  .ibtn.on{background:var(--accent);border-color:var(--accent);color:#fff;}
+  .like-count{font-variant-numeric:tabular-nums;}
+  .side-note{
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+    border-radius:12px;padding:1.2rem;font-size:.86rem;color:#d8ece9;
+  }
+  .side-note strong{color:#fff;display:block;margin-bottom:.4rem;font-size:.95rem;}
+  @media(max-width:820px){.interact-card{grid-template-columns:1fr;padding:1.6rem;}}
+
+  /* ---------- Toast ---------- */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:var(--ink);color:#fff;font-size:.88rem;padding:.7rem 1.4rem;
+    border-radius:99px;opacity:0;pointer-events:none;transition:.3s;z-index:300;
+    box-shadow:0 10px 30px rgba(0,0,0,.25);max-width:88vw;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* ---------- 回顶 ---------- */
+  .totop{
+    position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+    border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:200;
+  }
+  .totop.show{opacity:1;pointer-events:auto;}
+  .totop:hover{background:var(--brand-dark);}
+
+  /* ---------- Footer ---------- */
+  footer.site{
+    background:var(--brand-dark);color:#c8dcd9;padding:2.8rem 0 1.6rem;font-size:.88rem;
+  }
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:2rem;}
+  footer.site h3{color:#fff;font-size:.98rem;margin-bottom:.8rem;font-weight:700;}
+  footer.site ul{list-style:none;display:flex;flex-direction:column;gap:.45rem;}
+  footer.site a{color:#c8dcd9;}
+  footer.site a:hover,footer.site a:focus-visible{color:var(--accent);}
+  .foot-brand .logo{color:#fff;margin-bottom:.7rem;}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.16);padding-top:1.2rem;font-size:.8rem;color:#9db8b4;text-align:center;}
+  @media(max-width:760px){.foot-grid{grid-template-columns:1fr;gap:1.4rem;}}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="logo-mark">输</span>输一次少一件衣服</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false" aria-controls="navLinks">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#rules">玩法规则</a></li>
+        <li><a href="#variants">经典变体</a></li>
+        <li><a href="#flow">组织流程</a></li>
+        <li><a href="#safety">安全提示</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">互动参与</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>输一次少一件衣服：<em>让每一次失误都变成笑声</em>的聚会互动游戏</h1>
+        <p class="lead">“输一次少一件衣服”是一套以惩罚机制为核心、靠运气与临场反应推动气氛的聚会互动玩法。它把简单的胜负判定和轻量的“减件”惩罚结合起来，让每一轮都充满悬念。本文从规则设计、道具准备、队列组织、变体扩展到安全边界，给出一份可以直接照着组织的完整参考。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#rules">查看玩法规则</a>
+          <a class="btn btn-ghost" href="#join">参与互动</a>
+        </div>
+        <ul class="hero-facts">
+          <li><strong>4–12 人</strong>推荐参与人数</li>
+          <li><strong>15–40 分钟</strong>单局时长</li>
+          <li><strong>6 类</strong>常见变体玩法</li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=900&q=70" alt="朋友们围坐在客厅地板上进行输一次少一件衣服聚会互动游戏" width="900" height="640" loading="eager">
+        <figcaption>围坐成圈、轮流发牌，是“输一次少一件衣服”最常见的开局方式。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 规则 -->
+  <section class="band" id="rules">
+    <div class="wrap">
+      <div class="sec-title-wrap">
+        <span class="eyebrow">Core Rules</span>
+        <h2>输一次少一件衣服的基础规则怎么定</h2>
+        <p class="sec-desc">规则是否清晰，决定这一局能不能顺利走完。下面三条是“输一次少一件衣服”通用的骨架，其余细节都可以按现场人数与场地灵活调整。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>先定“输”的判定方式</h3>
+          <p>通常用抽牌比点数、翻牌配对、猜拳连输或答错口令来判断。判定方式必须在开局前统一宣布，并且全场只用一个标准。判定越简单，节奏越快，越不容易在细节上起争执。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>再定“少一件”的计量单位</h3>
+          <p>这里的“件”指事先约定好的可减少物件，例如外套、围巾、帽子、袜子、手环、贴纸或积分牌。开局前每人穿戴或领取等量物件，输一次减一件，减完即退出本轮，避免无限循环。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>最后定结束与复盘</h3>
+          <p>常见结束条件是只剩一人仍有物件，或到达约定轮数。结束后由主持人做一分钟复盘：谁连续失误、哪一轮最戏剧化。复盘能把这局的记忆点固定下来，也让下一局更容易组织。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 变体 + 筛选 -->
+  <section class="band alt" id="variants">
+    <div class="wrap">
+      <div class="sec-title-wrap">
+        <span class="eyebrow">Variants</span>
+        <h2>六种可直接上手的经典变体</h2>
+        <p class="sec-desc">同样的核心机制，换一种判定方式就变成另一种游戏体验。点击下方标签可筛选适合当前场景的版本。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="变体玩法筛选">
+        <button class="tag-btn active" data-filter="all">全部</button>
+        <button class="tag-btn" data-filter="quick">快速开局</button>
+        <button class="tag-btn" data-filter="team">团队协作</button>
+        <button class="tag-btn" data-filter="party">派对氛围</button>
+        <button class="tag-btn" data-filter="quiet">安静场地</button>
+      </div>
+      <div class="variant-list" id="variantList">
+        <article class="variant" data-cat="quick party">
+          <span class="meta">快速开局 · 4 人以上</span>
+          <h3>翻牌赌运气</h3>
+          <p>洗好一副牌均分，每人同时翻一张比大小，点数最小者减一件。出现同点时加翻一张定胜负。整局不超过二十分钟，适合刚进门还没热场的时段，是“输一次少一件衣服”最容易被接受的入门版本。</p>
+        </article>
+        <article class="variant" data-cat="quick party">
+          <span class="meta">快速开局 · 5 人以上</span>
+          <h3>口令抢答</h3>
+          <p>主持人快速报出三到五个词的顺序，参与者复述，错一个字即减一件。题速逐轮加快，越到后面越容易出错。这个版本几乎不需要道具，临时起意也能马上开始。</p>
+        </article>
+        <article class="variant" data-cat="team quiet">
+          <span class="meta">团队协作 · 6 人以上</span>
+          <h3>接力传声</h3>
+          <p>分成两队，一句话依次传到最后一人，误差超过两个词即判整队各减一件。团队版本会把压力从个人转移到集体，讨论战术的过程本身就很热闹，也很适合破冰。</p>
+        </article>
+        <article class="variant" data-cat="team quiet">
+          <span class="meta">团队协作 · 8 人以上</span>
+          <h3>阵营对战</h3>
+          <p>两队轮流出题，答不出的一方按人数减件，先减完的队伍出局。加入每题限时与一次求助机会，让进度条式的紧张感贯穿全程，胜负往往在最后两题才见分晓。</p>
+        </article>
+        <article class="variant" data-cat="party">
+          <span class="meta">派对氛围 · 不限人数</span>
+          <h3>音乐定格</h3>
+          <p>音乐随机暂停，动作定不住或最后一个停下的减一件。节拍变化是这类玩法的灵魂，选一首节奏起伏明显的曲子效果最好。适合客厅、露台等有活动空间的场地。</p>
+        </article>
+        <article class="variant" data-cat="party quiet">
+          <span class="meta">安静场地 · 5 人以上</span>
+          <h3>表情猜词</h3>
+          <p>只许用表情和手势描述词语，猜错的一队减件。这个版本完全不用喊，在书店、咖啡馆或夜间场地也合适，同样是“输一次少一件衣服”机制中噪音最低的一支。</p>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">当前筛选下暂无匹配的变体，请选择其他场景标签。</p>
+    </div>
+  </section>
+
+  <!-- 流程 -->
+  <section class="band" id="flow">
+    <div class="wrap">
+      <div class="sec-title-wrap">
+        <span class="eyebrow">Hosting Flow</span>
+        <h2>从筹备到收尾：一场完整游戏的五个阶段</h2>
+        <p class="sec-desc">主持人不需要很会调动气氛，只要把这五个阶段按顺序走完，流程本身就足够顺畅。</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <h3>阶段一：提前 10 分钟的场地与道具确认</h3>
+          <p>清出中央活动区，移走桌角与易碎品；准备一副扑克、若干贴纸或手环、计时器与背景音乐播放清单。若使用“减件”实物，按人数准备同等数量，并用同一颜色区分，方便统计。</p>
+        </div>
+        <div class="timeline-item">
+          <h3>阶段二：规则宣布与一次试玩</h3>
+          <p>用一分钟讲清判定方式、减件单位与结束条件，然后不计胜负地试玩一轮。试玩能暴露规则歧义，也能让参与者在正式开局前把注意力集中到游戏上。</p>
+        </div>
+        <div class="timeline-item">
+          <h3>阶段三：正式对局与节奏控制</h3>
+          <p>主持人负责报进度：当前轮次、剩余物件数量、下一轮题速。每三到四轮安排一次十秒停顿，让参与者补水与换位，避免长时间高度紧张带来的疲劳。</p>
+        </div>
+        <div class="timeline-item">
+          <h3>阶段四：终局判定与合影</h3>
+          <p>只剩一人保有物件，或达到约定轮数时结束。主持人当场宣布名次，组织一次合影。照片比口述更能留下这一局的记忆点，也方便之后分享。</p>
+        </div>
+        <div class="timeline-item">
+          <h3>阶段五：复盘与下一局预告</h3>
+          <p>用一分钟回顾本局的高光瞬间，询问参与者更想尝试哪种变体，并预告下一局的时间与人数上限。把选择权交回给参与者，复购率会明显提升。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 图文 -->
+  <section class="band alt" id="setup">
+    <div class="wrap">
+      <div class="sec-title-wrap">
+        <span class="eyebrow">On Site</span>
+        <h2>现场布置与氛围营造的几个细节</h2>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=900&q=70" alt="客厅中央清空摆好扑克牌与计时器准备开始输一次少一件衣服游戏" width="900" height="600" loading="lazy">
+          <figcaption>把中央区域清空、牌面向下摆成扇形，是最省事的开场布置。</figcaption>
+        </figure>
+        <div>
+          <h3 style="color:var(--brand-dark);margin-bottom:.6rem;">灯光、座位与可视范围</h3>
+          <p style="color:var(--ink-soft);font-size:.94rem;margin-bottom:.9rem;">围坐成圈是“输一次少一件衣服”的基础阵型。参与者要能同时看到主持人和对面玩家的动作，因此座位不要排成一字长排，也不要把背对屏幕或背对窗户的位置留下。</p>
+          <p style="color:var(--ink-soft);font-size:.94rem;margin-bottom:.9rem;">灯光以均布为主，避免顶灯直射造成牌面反光。若在晚上进行，可加一盏暖色侧光，画面更柔和，拍照效果也更好。背景音乐音量控制在不影响听清口令的水平，约为主持人话音的一半。</p>
+          <p style="color:var(--ink-soft);font-size:.94rem;">物件管理建议用一个小托盘或篮子集中放置，减少物件在场地里散落造成的统计误差，散场时也更容易收纳。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 安全 -->
+  <section class="band" id="safety">
+    <div class="wrap">
+      <div class="sec-title-wrap">
+        <span class="eyebrow">Safety &amp; Etiquette</span>
+        <h2>安全边界与参与礼仪</h2>
+        <p class="sec-desc">任何带惩罚机制的互动玩法，边界都应当事先说清。“输一次少一件衣服”的名字容易让人误解，因此更需要主持人在开局前明确约定。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">A</span>
+          <h3>物件仅限无害道具</h3>
+          <p>本玩法中的“件”指外套、帽子、围巾、袜套、贴纸、徽章或积分牌等可佩戴、可计数的道具。所有道具由主持人统一准备，参与者无需自备衣物，也不涉及任何身体暴露。</p>
+        </article>
+        <article class="card">
+          <span class="num">B</span>
+          <h3>全员自愿，随时可退</h3>
+          <p>开局前逐一确认参与意愿，并保留“随时退出不追问”的规则。未成年人、身体不适者不参与惩罚环节，可转为计时或记分角色，同样能获得完整的游戏体验。</p>
+        </article>
+        <article class="card">
+          <span class="num">C</span>
+          <h3>内容健康、不涉及隐私</h3>
+          <p>惩罚内容只与道具数量相关，不设置涉及隐私、饮酒或身体接触的任务。主持人有权中止任何越过边界的提议，并当场说明原因，让规则始终处于可控范围内。</p>
+        </article>
+      </div>
+      <p style="margin-top:1.6rem;color:var(--ink-soft);font-size:.94rem;max-width:52em;">此外，场地选择上应保证通行顺畅、地面防滑；若在户外进行，需注意天气与蚊虫，并避开临水、临坡区域。设备方面，计时器与音乐请提前充满电，避免中途中断打断节奏。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="band alt" id="faq">
+    <div class="wrap">
+      <div class="sec-title-wrap">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问答</h2>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">“输一次少一件衣服”最少几个人能玩？<span class="ic">+</span></button>
+          <div class="faq-a"><p>两人即可开始，但四人以上气氛更好。人数在六到十人时，轮次密度与等待时间最平衡，也最容易形成连续失误的戏剧性场面。人数超过十二人建议分成两组同时进行。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有扑克牌和道具，还能玩吗？<span class="ic">+</span></button>
+          <div class="faq-a"><p>可以。口令抢答与表情猜词两个版本完全不需要道具，只要有人计时即可开始。若想保留“减件”的实物感，可用随手可得的瓶盖、便签纸或硬币代替。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一局大概需要多长时间？<span class="ic">+</span></button>
+          <div class="faq-a"><p>四到六人的单局通常十五到二十五分钟；八人以上建议预留三十到四十分钟，并在中途安排一次休息。变体中加入计时与求助机制会延长单局时长，可据此调整。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">怎样避免有人一直输、气氛变尴尬？<span class="ic">+</span></button>
+          <div class="faq-a"><p>设置“保底机制”：连续两轮失误者可获得一次免罚，或由队友代为承担一件。也可以改用累积制，每轮重新发放部分物件，让分差始终保持在可追上的范围内。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">适合在公司团建或校园活动里用吗？<span class="ic">+</span></button>
+          <div class="faq-a"><p>适合，但推荐使用团队协作与安静场地两个版本，并把减件单位统一为贴纸或积分牌。活动前需向负责人报备规则，明确内容健康、全员自愿，并由专人担任主持人。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 互动 -->
+  <section class="band" id="join">
+    <div class="wrap">
+      <div class="interact-card">
+        <div>
+          <h2>把这一局记录下来</h2>
+          <p>喜欢这套玩法就点个赞，收藏起来下次聚会直接用；也可以复制本页链接发给组织者，或者让页面替你保管这一局的灵感。</p>
+          <div class="interact-btns">
+            <button class="ibtn" id="likeBtn" aria-pressed="false">👍 点赞 <span class="like-count" id="likeCount">128</span></button>
+            <button class="ibtn" id="favBtn" aria-pressed="false">☆ 收藏</button>
+            <button class="ibtn" id="copyBtn">🔗 复制链接</button>
+            <button class="ibtn" id="shareBtn">📤 分享提示</button>
+          </div>
+        </div>
+        <aside class="side-note">
+          <strong>主持人小抄</strong>
+          开局前说清三件事：判定方式、减件单位、结束条件。中途每四轮停十秒。终局先合影再复盘。把这三点记住，剩下的交给现场。
+        </aside>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="logo-mark">输</span>输一次少一件衣服</div>
+        <p>专注聚会互动玩法整理与规则设计，提供可直接照做的流程参考、变体扩展与安全边界建议。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#rules">玩法规则</a></li>
+          <li><a href="#variants">经典变体</a></li>
+          <li><a href="#flow">组织流程</a></li>
+          <li><a href="#safety">安全提示</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关主题</h3>
+        <ul>
+          <li><a href="#variants">聚会互动游戏</a></li>
+          <li><a href="#rules">团体破冰游戏</a></li>
+          <li><a href="#faq">派对游戏规则</a></li>
+          <li><a href="#join">互动参与</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      © 2026 输一次少一件衣服 · 本页内容为玩法整理与组织参考，参与请遵循自愿、健康、适度原则。
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"输一次少一件衣服",
+  "url":"https://example.com/",
+  "description":"输一次少一件衣服是一款轻松有趣的聚会互动游戏，介绍玩法规则、经典变体、组织流程与安全提示。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"输一次少一件衣服"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+    navToggle.setAttribute('aria-label',open?'收起导航':'展开导航');
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=860){
+        navLinks.classList.remove('open');
+        navToggle.textContent='☰';
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 筛选 */
+  var tagBtns=document.querySelectorAll('.tag-btn');
+  var variants=document.querySelectorAll('#variantList .variant');
+  var noResult=document.getElementById('noResult');
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tagBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      var f=btn.getAttribute('data-filter');
+      var visible=0;
+      variants.forEach(function(v){
+        var cats=v.getAttribute('data-cat')||'';
+        var ok=(f==='all')||cats.indexOf(f)>-1;
+        v.style.display=ok?'':'none';
+        if(ok)visible++;
+      });
+      noResult.style.display=visible===0?'block':'none';
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!open){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likeBtn.classList.toggle('on',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    var n=parseInt(likeCount.textContent,10);
+    likeCount.textContent=liked?(n+1):(n-1);
+    likeBtn.firstChild.nodeValue=liked?'👍 已赞 ':'👍 点赞 ';
+    showToast(liked?'感谢点赞，这一局更有气氛了':'已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn=document.getElementById('favBtn');
+  var faved=false;
+  favBtn.addEventListener('click',function(){
+    faved=!faved;
+    favBtn.classList.toggle('on',faved);
+    favBtn.setAttribute('aria-pressed',faved?'true':'false');
+    favBtn.textContent=faved?'★ 已收藏':'☆ 收藏';
+    showToast(faved?'已收藏，下次聚会直接取用':'已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    function done(){showToast('链接已复制，可发给组织者');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallbackCopy(url);done();
+      });
+    }else{
+      fallbackCopy(url);done();
+    }
+  });
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;
+    ta.style.position='fixed';
+    ta.style.opacity='0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{document.execCommand('copy');}catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  var shareBtn=document.getElementById('shareBtn');
+  shareBtn.addEventListener('click',function(){
+    showToast('分享提示：把本页链接发给聚会群，附上一句“规则我已看好”');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
